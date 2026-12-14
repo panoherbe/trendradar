@@ -7,7 +7,7 @@ Beispielregion (Südwestsachsen, 906 Unternehmen), mit offenen KI-Modellen auf d
 ![Rundgang durch den Trend-Radar: Zukunftsfeld wählen, Thema mit Bausteinen, passende Firmen mit Zitat und Quelle, Filter nach Kreis, Firmenprofil aus der Website, Partner finden, Kreise](medien/rundgang.gif)
 
 <sub>Rundgang, 79 Sekunden, ohne Ton, mit Untertiteln; aufgenommen am 16.11.2026 an einer laufenden Installation
-dieses Repositorys. [Video herunterladen (MP4, 4,5 MB)](https://github.com/panoherbe/trendradar/raw/main/medien/rundgang.mp4)
+des Prototyps. [Video herunterladen (MP4, 4,5 MB)](https://github.com/panoherbe/trendradar/raw/main/medien/rundgang.mp4)
 · Text des Rundgangs weiter unten.</sub>
 
 > **Demo-Version.** Dieses Repository zeigt Bilder, Messwerte und Prüfprotokolle des Prototyps. Der Quellcode ist nicht Teil der Demo-Version. Fassungen bis einschließlich Commit `472dd7d` stehen unter AGPL-3.0-only und bleiben unter dieser Lizenz; ab dem Commit „Demo-Version“ (14.12.2026) gilt: alle Rechte vorbehalten.
@@ -23,11 +23,11 @@ Kurz: für alle, die wissen wollen, was die Firmen ihrer Region können, und daf
   Wärmenetze?
 - **Regionalmanagements, Cluster, Transferstellen von Hochschulen:** Wer kann mit wem ein Thema gemeinsam anbieten?
 
-## Was Sie damit fragen können → läuft hier schon
+## Was Sie damit fragen können → läuft im Prototyp
 
 Kurz: Jede Zahl unten ist gemessen und steht mit Datum in [`nachweis/`](nachweis/).
 
-| Frage | läuft hier schon (Stand 11.11.2026; Lasttest 16.11.2026) |
+| Frage | läuft im Prototyp (Stand 11.11.2026; Lasttest 16.11.2026) |
 |---|---|
 | Welche Firmen passen zu einem Zukunftsthema? | 906 Unternehmen × 47 Themen = 42.582 Einordnungen in 11 Zukunftsfeldern; 956 Paare mit Nachweis |
 | Kann ich das nachprüfen? | Stufen 1–10, in Worten gezeigt („starker Nachweis“, „Nachweis“, „Hinweis“); jeder Nachweis zeigt seine Textstelle: öffentliche Bekanntmachung oder Website, mit wörtlichem Zitat und Link. Nachgeprüft: 3.746 von 3.746 gezeigten Zitaten stehen wörtlich in der gespeicherten Quelle |
@@ -105,8 +105,8 @@ Kurz: ein Prototyp auf offenen Daten einer Beispielregion, kein fertiges Produkt
 | Heute noch nicht enthalten | Wie es weitergehen kann |
 |---|---|
 | Ein vollständiger Unternehmensbestand: die 906 Unternehmen haben öffentliche Aufträge gewonnen; Bau und Dienstleistung sind über-, Industrie ist unterrepräsentiert | ein vollständiger Bestand einer Region (z. B. aus offenen Registerdaten) mit Import, Prüfung, Fehlerbericht und Dublettenerkennung |
-| Andere Regionen ohne Programmierung: Region und Kreise der Beispielregion stehen heute im Code (`trendradar/quellen/auftraege.py`, `trendradar/abfragen.py`) | Region als Einstellung, Daten neu rechnen |
-| Abgestimmte Themen: die mitgelieferte Taxonomie ist eine eigene Beispiel-Taxonomie (11 Zukunftsfelder, 47 Themen) | Themen und Bausteine mit Fachleuten einer Region abstimmen; eine Taxonomie ist eine einzige Datei ([`taxonomie/trends.yaml`](taxonomie/trends.yaml)) |
+| Andere Regionen ohne Programmierung: Region und Kreise der Beispielregion stehen heute im Code | Region als Einstellung, Daten neu rechnen |
+| Abgestimmte Themen: die mitgelieferte Taxonomie ist eine eigene Beispiel-Taxonomie (11 Zukunftsfelder, 47 Themen) | Themen und Bausteine mit Fachleuten einer Region abstimmen; eine Taxonomie ist eine einzige Datei |
 | Ein Urteil von Fachleuten: die Zweitbewertung stammt von einem großen Sprachmodell; einige Nachweise, die sie sieht, findet der Radar nicht ([Messprotokoll 11.11.2026](nachweis/2026-11-11/MESSPROTOKOLL.md), Abschnitt 4) | eine Referenzstichprobe, von Fachleuten bewertet, und die Schwellen daran ausrichten |
 | Kalibrierte Schwellen: die Schwellen für semantische Nähe sind am Vorgängermodell von Hand an Grenzfällen festgelegt und für das neue Modell über die Verteilung übertragen | Kalibrierung an der Referenzstichprobe, je Modell und Taxonomie-Version |
 | Hardware für das große Modell: auf der GPU dieser Demo (12 GB) liegt `qwen3.8:27b` nur etwa zur Hälfte im Grafikspeicher, die Gegenprüfung braucht rund 13 s je Paar | eine GPU mit genug Speicher; das Modell ist austauschbar |
